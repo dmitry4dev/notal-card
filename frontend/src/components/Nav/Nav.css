@@ -1,0 +1,52 @@
+.header__nav {
+  display: flex;
+}
+
+.nav__list {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 1.5rem;
+}
+
+.nav-list__item {
+  display: flex;
+  align-items: center;
+}
+
+.nav-list__link {
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.nav-list__btn {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Дополнительные стили для hover-эффектов */
+.nav-list__link:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.nav-list__btns:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.active-link {
+  background-color: #34495e;
+  color: #f39c12;
+}
+
+.auth-link {
+  background-color: #f39c12;
+  color: white;
+}
